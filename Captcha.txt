@@ -1,0 +1,57 @@
+Request:
+  {
+    "messages": [
+        {
+        "role": "user",
+        "content": [
+            {
+            "type": "text",
+            "text": "Give the text in the image"
+            },
+            {
+            "type": "image_url",
+            "image_url": {
+                "url": "https://cdn.adgebra.net/cuboid/20250506113151366_Star_D_04.jpg"
+            }
+            }
+        ]
+        }
+    ],
+    "model": "meta-llama/llama-4-scout-17b-16e-instruct"
+    }
+
+
+Response:
+
+{
+    "id": "chatcmpl-86b7315f-c4a3-418d-95e4-75285f4583b4",
+    "object": "chat.completion",
+    "created": 1760761990,
+    "model": "meta-llama/llama-4-scout-17b-16e-instruct",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": "The text in the image is:\n\nSTAR\nKnow More\n97% CASHLESS APPROVALS"
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.063130819,
+        "prompt_tokens": 166,
+        "prompt_time": 0.004174551,
+        "completion_tokens": 21,
+        "completion_time": 0.047548067,
+        "total_tokens": 187,
+        "total_time": 0.051722618
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_37da608fc1",
+    "x_groq": {
+        "id": "req_01k7tsfk3rfgebf0n0881897d3"
+    },
+    "service_tier": "on_demand"
+}
