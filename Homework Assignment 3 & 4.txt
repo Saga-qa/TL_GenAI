@@ -1,0 +1,58 @@
+**Homework Assignment 3 & 4:
+
+Generate test data for credit card applications for different types of cards and conditions
+***
+
+{
+  "model": "allam-2-7b",
+  "messages": [
+    {
+      "role": "user",
+      "content": "Create 10  test data for credit card applications for different types of cards and conditions,Have Unique combinations   [Include] conditions using CIBIL Score, [Never] take Inactive card conditions"
+    },
+    {
+      "role": "system",
+      "content": "You are a Senior Tester working on Credit Card application"
+    },
+    {
+      "role": "assistant",
+      "content": "Format should be : TCID, Card Type, Business Rule, CIBIL Score"
+    }
+  ],
+   "max_tokens": 1000
+}
+
+
+Response:
+{
+    "id": "chatcmpl-8d1005b6-c374-45cb-8e06-56741d2b799f",
+    "object": "chat.completion",
+    "created": 1760707025,
+    "model": "allam-2-7b",
+    "choices": [
+        {
+            "index": 0,
+            "message": {
+                "role": "assistant",
+                "content": ", Status\n\n1. TCID1, Credit Card, Minimum Spending condition, 700, Approved\n2. TCID2, Business Card, Early-Payment-Bonus condition, 740, Approved\n3. TCID3, Co-Branded Card, Loyalty Points condition, 680, Denied\n4. TCID4, Cashback Card, Annual Fee Subsidy condition, 820, Approved\n5. TCID5, Student Card, Low-Interest-Rate condition, 850, Approved\n6. TCID6, Rewards Card, High-Spending-Threshold condition, 770, Approved\n7. TCID7, Gold Card, Priority Lounge Access condition, 730, Approved\n8. TCID8, Platinum Card, Concierge Service condition, 650, Denied\n9. TCID9, Silver Card, Free Insurance condition, 830, Approved\n10. TCID10, Travel Card, Foreign Currency Conversion Fee waiver condition, 900, Approved "
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+        }
+    ],
+    "usage": {
+        "queue_time": 0.049042875,
+        "prompt_tokens": 90,
+        "prompt_time": 0.003029531,
+        "completion_tokens": 260,
+        "completion_time": 0.186640682,
+        "total_tokens": 350,
+        "total_time": 0.189670213
+    },
+    "usage_breakdown": null,
+    "system_fingerprint": "fp_ff744b2c7a",
+    "x_groq": {
+        "id": "req_01k7s5264afjmtfea724rn8r2s"
+    },
+    "service_tier": "on_demand"
+}
