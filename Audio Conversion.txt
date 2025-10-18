@@ -1,0 +1,17 @@
+
+
+curl --location 'https://api.groq.com/openai/v1/audio/translations' \
+--header 'Content-Type: multipart/form-data' \
+--header 'Authorization: Bearer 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' \
+--header 'Cookie: __cf_bm=Zh8O..PfyCT5Kcq15KVQCUDD_8KDXODy8EnjUQbuVSc-1760706944-1.0.1.1-__EAf.9iNPTaTBGk2UFcboY_qHZ5SmpbXUq3pUT9CyUH1loZ3JVnBQCQyf.HFef.5WMzWXiwqMBv7BxYQ44O47PaWF96wOn4_6q31L6urQA' \
+--form 'model="whisper-large-v3"' \
+--form 'file=@"/C:/Users/DELL/Downloads/WhatsApp Ptt 2025-10-11 at 18.12.15.ogg"'
+
+
+Response:
+{
+    "text": " Amazing Rudra! Keep smiling and dance like this. All the best!",
+    "x_groq": {
+        "id": "req_01k7s55sd5ezm83850v7zc261t"
+    }
+}
